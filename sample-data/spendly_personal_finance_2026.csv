@@ -1,0 +1,121 @@
+Date,Title,Category,Type,Amount,Payment Method,Notes
+2026-07-01,Monthly Salary,Salary,income,45000,Bank Transfer,Monthly salary credit
+2026-07-04,Freelance UI Design,Freelance,income,8538,Bank Transfer,Client milestone
+2026-07-06,Zomato Order,Food,expense,477.5,UPI,Dinner delivery
+2026-07-08,Swiggy Instamart,Food,expense,861,UPI,Weekly groceries
+2026-07-10,Uber Auto,Transport,expense,275,UPI,Office commute
+2026-07-12,Metro Card Recharge,Transport,expense,614,UPI,Monthly metro pass
+2026-07-14,Amazon India,Shopping,expense,1852,Debit Card,Household items
+2026-07-16,Airtel Fiber Broadband,Bills,expense,771,UPI,Monthly internet
+2026-07-18,Electricity Bill,Bills,expense,1641,UPI,Monthly power bill
+2026-07-20,House Rent,Bills,expense,12000,Bank Transfer,Monthly apartment rent
+2026-07-22,Netflix Subscription,Entertainment,expense,199,Credit Card,Streaming plan
+2026-07-24,Spotify Premium,Entertainment,expense,119,Credit Card,Music plan
+2026-07-26,Apollo Pharmacy,Healthcare,expense,607,Debit Card,Medicines and vitamins
+2026-07-28,Udemy Course,Education,expense,735,Credit Card,Full-stack course
+2026-07-03,Cafe Coffee Day,Food,expense,415,UPI,Coffee meetup
+2026-07-05,BookMyShow PVR,Entertainment,expense,424,UPI,Weekend movie
+2026-07-07,Flipkart Fashion,Shopping,expense,1413,Credit Card,Clothing order
+2026-07-09,Local Fruit Market,Food,expense,242,Cash,Fresh fruits
+2026-07-11,Petrol Pump,Transport,expense,951,Debit Card,Fuel refill
+2026-07-13,Gym Membership,Healthcare,expense,1220,UPI,Monthly fitness fee
+2026-08-01,Monthly Salary,Salary,income,45000,Bank Transfer,Monthly salary credit
+2026-08-04,Freelance UI Design,Freelance,income,8575,Bank Transfer,Client milestone
+2026-08-06,Zomato Order,Food,expense,514.5,UPI,Dinner delivery
+2026-08-08,Swiggy Instamart,Food,expense,898,UPI,Weekly groceries
+2026-08-10,Uber Auto,Transport,expense,132,UPI,Office commute
+2026-08-12,Metro Card Recharge,Transport,expense,471,UPI,Monthly metro pass
+2026-08-14,Amazon India,Shopping,expense,1889,Debit Card,Household items
+2026-08-16,Airtel Fiber Broadband,Bills,expense,808,UPI,Monthly internet
+2026-08-18,Electricity Bill,Bills,expense,1678,UPI,Monthly power bill
+2026-08-20,House Rent,Bills,expense,12000,Bank Transfer,Monthly apartment rent
+2026-08-22,Netflix Subscription,Entertainment,expense,199,Credit Card,Streaming plan
+2026-08-24,Spotify Premium,Entertainment,expense,119,Credit Card,Music plan
+2026-08-26,Apollo Pharmacy,Healthcare,expense,644,Debit Card,Medicines and vitamins
+2026-08-28,Udemy Course,Education,expense,592,Credit Card,Full-stack course
+2026-08-03,Cafe Coffee Day,Food,expense,272,UPI,Coffee meetup
+2026-08-05,BookMyShow PVR,Entertainment,expense,461,UPI,Weekend movie
+2026-08-07,Flipkart Fashion,Shopping,expense,1450,Credit Card,Clothing order
+2026-08-09,Local Fruit Market,Food,expense,279,Cash,Fresh fruits
+2026-08-11,Petrol Pump,Transport,expense,988,Debit Card,Fuel refill
+2026-08-13,Gym Membership,Healthcare,expense,1257,UPI,Monthly fitness fee
+2026-09-01,Monthly Salary,Salary,income,45000,Bank Transfer,Monthly salary credit
+2026-09-04,Freelance UI Design,Freelance,income,8612,Bank Transfer,Client milestone
+2026-09-06,Zomato Order,Food,expense,371.5,UPI,Dinner delivery
+2026-09-08,Swiggy Instamart,Food,expense,755,UPI,Weekly groceries
+2026-09-10,Uber Auto,Transport,expense,169,UPI,Office commute
+2026-09-12,Metro Card Recharge,Transport,expense,508,UPI,Monthly metro pass
+2026-09-14,Amazon India,Shopping,expense,1926,Debit Card,Household items
+2026-09-16,Airtel Fiber Broadband,Bills,expense,845,UPI,Monthly internet
+2026-09-18,Electricity Bill,Bills,expense,1715,UPI,Monthly power bill
+2026-09-20,House Rent,Bills,expense,12000,Bank Transfer,Monthly apartment rent
+2026-09-22,Netflix Subscription,Entertainment,expense,199,Credit Card,Streaming plan
+2026-09-24,Spotify Premium,Entertainment,expense,119,Credit Card,Music plan
+2026-09-26,Apollo Pharmacy,Healthcare,expense,501,Debit Card,Medicines and vitamins
+2026-09-28,Udemy Course,Education,expense,629,Credit Card,Full-stack course
+2026-09-03,Cafe Coffee Day,Food,expense,309,UPI,Coffee meetup
+2026-09-05,BookMyShow PVR,Entertainment,expense,498,UPI,Weekend movie
+2026-09-07,Flipkart Fashion,Shopping,expense,1487,Credit Card,Clothing order
+2026-09-09,Local Fruit Market,Food,expense,316,Cash,Fresh fruits
+2026-09-11,Petrol Pump,Transport,expense,1025,Debit Card,Fuel refill
+2026-09-13,Gym Membership,Healthcare,expense,1294,UPI,Monthly fitness fee
+2026-10-01,Monthly Salary,Salary,income,45000,Bank Transfer,Monthly salary credit
+2026-10-04,Freelance UI Design,Freelance,income,8469,Bank Transfer,Client milestone
+2026-10-06,Zomato Order,Food,expense,408.5,UPI,Dinner delivery
+2026-10-08,Swiggy Instamart,Food,expense,792,UPI,Weekly groceries
+2026-10-10,Uber Auto,Transport,expense,206,UPI,Office commute
+2026-10-12,Metro Card Recharge,Transport,expense,545,UPI,Monthly metro pass
+2026-10-14,Amazon India,Shopping,expense,1963,Debit Card,Household items
+2026-10-16,Airtel Fiber Broadband,Bills,expense,882,UPI,Monthly internet
+2026-10-18,Electricity Bill,Bills,expense,1752,UPI,Monthly power bill
+2026-10-20,House Rent,Bills,expense,12000,Bank Transfer,Monthly apartment rent
+2026-10-22,Netflix Subscription,Entertainment,expense,199,Credit Card,Streaming plan
+2026-10-24,Spotify Premium,Entertainment,expense,119,Credit Card,Music plan
+2026-10-26,Apollo Pharmacy,Healthcare,expense,538,Debit Card,Medicines and vitamins
+2026-10-28,Udemy Course,Education,expense,666,Credit Card,Full-stack course
+2026-10-03,Cafe Coffee Day,Food,expense,346,UPI,Coffee meetup
+2026-10-05,BookMyShow PVR,Entertainment,expense,535,UPI,Weekend movie
+2026-10-07,Flipkart Fashion,Shopping,expense,1524,Credit Card,Clothing order
+2026-10-09,Local Fruit Market,Food,expense,353,Cash,Fresh fruits
+2026-10-11,Petrol Pump,Transport,expense,1062,Debit Card,Fuel refill
+2026-10-13,Gym Membership,Healthcare,expense,1151,UPI,Monthly fitness fee
+2026-11-01,Monthly Salary,Salary,income,45000,Bank Transfer,Monthly salary credit
+2026-11-04,Freelance UI Design,Freelance,income,8506,Bank Transfer,Client milestone
+2026-11-06,Zomato Order,Food,expense,445.5,UPI,Dinner delivery
+2026-11-08,Swiggy Instamart,Food,expense,829,UPI,Weekly groceries
+2026-11-10,Uber Auto,Transport,expense,243,UPI,Office commute
+2026-11-12,Metro Card Recharge,Transport,expense,582,UPI,Monthly metro pass
+2026-11-14,Amazon India,Shopping,expense,2000,Debit Card,Household items
+2026-11-16,Airtel Fiber Broadband,Bills,expense,739,UPI,Monthly internet
+2026-11-18,Electricity Bill,Bills,expense,1609,UPI,Monthly power bill
+2026-11-20,House Rent,Bills,expense,12000,Bank Transfer,Monthly apartment rent
+2026-11-22,Netflix Subscription,Entertainment,expense,199,Credit Card,Streaming plan
+2026-11-24,Spotify Premium,Entertainment,expense,119,Credit Card,Music plan
+2026-11-26,Apollo Pharmacy,Healthcare,expense,575,Debit Card,Medicines and vitamins
+2026-11-28,Udemy Course,Education,expense,703,Credit Card,Full-stack course
+2026-11-03,Cafe Coffee Day,Food,expense,383,UPI,Coffee meetup
+2026-11-05,BookMyShow PVR,Entertainment,expense,572,UPI,Weekend movie
+2026-11-07,Flipkart Fashion,Shopping,expense,1561,Credit Card,Clothing order
+2026-11-09,Local Fruit Market,Food,expense,210,Cash,Fresh fruits
+2026-11-11,Petrol Pump,Transport,expense,919,Debit Card,Fuel refill
+2026-11-13,Gym Membership,Healthcare,expense,1188,UPI,Monthly fitness fee
+2026-12-01,Monthly Salary,Salary,income,45000,Bank Transfer,Monthly salary credit
+2026-12-04,Freelance UI Design,Freelance,income,8543,Bank Transfer,Client milestone
+2026-12-06,Zomato Order,Food,expense,482.5,UPI,Dinner delivery
+2026-12-08,Swiggy Instamart,Food,expense,866,UPI,Weekly groceries
+2026-12-10,Uber Auto,Transport,expense,280,UPI,Office commute
+2026-12-12,Metro Card Recharge,Transport,expense,619,UPI,Monthly metro pass
+2026-12-12,Amazon India,Shopping,expense,1857,Debit Card,Household items
+2026-12-12,Airtel Fiber Broadband,Bills,expense,776,UPI,Monthly internet
+2026-12-12,Electricity Bill,Bills,expense,1646,UPI,Monthly power bill
+2026-12-12,House Rent,Bills,expense,12000,Bank Transfer,Monthly apartment rent
+2026-12-12,Netflix Subscription,Entertainment,expense,199,Credit Card,Streaming plan
+2026-12-12,Spotify Premium,Entertainment,expense,119,Credit Card,Music plan
+2026-12-12,Apollo Pharmacy,Healthcare,expense,612,Debit Card,Medicines and vitamins
+2026-12-12,Udemy Course,Education,expense,740,Credit Card,Full-stack course
+2026-12-03,Cafe Coffee Day,Food,expense,420,UPI,Coffee meetup
+2026-12-05,BookMyShow PVR,Entertainment,expense,429,UPI,Weekend movie
+2026-12-07,Flipkart Fashion,Shopping,expense,1418,Credit Card,Clothing order
+2026-12-09,Local Fruit Market,Food,expense,247,Cash,Fresh fruits
+2026-12-11,Petrol Pump,Transport,expense,956,Debit Card,Fuel refill
+2026-12-12,Gym Membership,Healthcare,expense,1225,UPI,Monthly fitness fee
