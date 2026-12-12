@@ -1,11 +1,10 @@
 import { useState } from "react";
-import { ShieldCheck, Lock, Sparkles } from "lucide-react";
+import { ShieldCheck, Lock } from "lucide-react";
 import SpendlyLogo from "./SpendlyLogo";
 
 export default function AuthScreen({
   onLogin,
   onSignup,
-  onDemoLogin,
   backendConnected,
 }) {
   const [mode, setMode] = useState("login");
@@ -57,18 +56,6 @@ export default function AuthScreen({
     }
   };
 
-  const handleDemo = async () => {
-    setError("");
-    setIsSubmitting(true);
-    try {
-      await onDemoLogin();
-    } catch (err) {
-      setError(err.message || "Could not sign into demo account.");
-    } finally {
-      setIsSubmitting(false);
-    }
-  };
-
   return (
     <div className="auth-shell">
       <div className="auth-card">
@@ -113,7 +100,7 @@ export default function AuthScreen({
               <span>Full Name</span>
               <input
                 type="text"
-                placeholder="e.g., Nishita"
+                placeholder="Enter your full name"
                 value={name}
                 onChange={(e) => setName(e.target.value)}
                 autoFocus
@@ -161,24 +148,10 @@ export default function AuthScreen({
 
         {!backendConnected && (
           <p className="muted auth-offline-hint">
-            Backend API is offline right now — use the portfolio account below
-            for Local Browser Mode, or start the FastAPI server.
+            Connecting to the Spendly server — if it was resting, wait a few
+            seconds and try signing in.
           </p>
         )}
-
-        <div className="auth-divider">
-          <span>or</span>
-        </div>
-
-        <button
-          type="button"
-          className="secondary-btn auth-demo-btn"
-          disabled={isSubmitting}
-          onClick={handleDemo}
-        >
-          <Sparkles size={16} />
-          <span>Continue with Nishita&apos;s Portfolio Account</span>
-        </button>
 
         <div className="security-banner auth-sec-note">
           <ShieldCheck size={16} />

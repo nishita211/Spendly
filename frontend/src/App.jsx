@@ -47,7 +47,6 @@ import {
   deleteGoalApi,
   deleteSubscriptionApi,
   deleteTransactionApi,
-  demoLoginApi,
   fetchBudgetsApi,
   fetchGoalsApi,
   fetchMeApi,
@@ -748,33 +747,6 @@ function App() {
     await applyAuthSession(res, false);
   };
 
-  const handleDemoLogin = async () => {
-    const isOnline = await checkBackendHealth();
-    setBackendConnected(isOnline);
-    if (isOnline) {
-      const res = await demoLoginApi();
-      await applyAuthSession(res, true);
-      return;
-    }
-
-    setAuthToken("offline-demo-session");
-    setAuthUser({
-      id: "local-user",
-      name: "Nishita",
-      email: "nishita@spendly.local",
-    });
-    const [localTx, localB, localS, localG] = await Promise.all([
-      loadStoredTransactions(),
-      loadStoredCollection("budgets", []),
-      loadStoredCollection("subscriptions", []),
-      loadStoredCollection("goals", []),
-    ]);
-    setTransactions(localTx);
-    setBudgets(localB);
-    setSubscriptions(localS);
-    setGoals(localG);
-  };
-
   const handleUpdateProfile = async ({ name, email }) => {
     if (backendConnected) {
       const updatedUser = await updateProfileApi({ name, email });
@@ -833,7 +805,6 @@ function App() {
       <AuthScreen
         onLogin={handleLogin}
         onSignup={handleSignup}
-        onDemoLogin={handleDemoLogin}
         backendConnected={backendConnected}
       />
     );
