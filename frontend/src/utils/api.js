@@ -1,5 +1,5 @@
 // Spendly REST API Client (uses same-origin /api proxy in dev, or VITE_API_URL in production)
-const API_BASE_URL = import.meta.env.VITE_API_URL || "";
+const API_BASE_URL = (import.meta.env.VITE_API_URL || "").replace(/\/+$/, "");
 
 const TOKEN_KEY = "spendly_auth_token_v1";
 
@@ -23,7 +23,7 @@ export function setAuthToken(token) {
   }
 }
 
-async function requestJson(path, options = {}, timeoutMs = 8000) {
+async function requestJson(path, options = {}, timeoutMs = 30000) {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), timeoutMs);
   const token = getAuthToken();
@@ -64,9 +64,9 @@ async function requestJson(path, options = {}, timeoutMs = 8000) {
   }
 }
 
-export async function checkBackendHealth() {
+export async function checkBackendHealth(timeoutMs = 15000) {
   try {
-    const data = await requestJson("/api/health", { method: "GET" }, 3000);
+    const data = await requestJson("/api/health", { method: "GET" }, timeoutMs);
     return data?.status === "ok";
   } catch {
     return false;

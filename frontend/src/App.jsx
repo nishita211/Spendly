@@ -142,12 +142,12 @@ function App() {
       isManualRetry = false,
       allowMigrateLocal = true
     ) => {
-      const isOnline = await checkBackendHealth();
+      const isOnline = await checkBackendHealth(isManualRetry ? 35000 : 15000);
       setBackendConnected(isOnline);
       if (!isOnline) {
         if (isManualRetry) {
           setStatusMessage(
-            "Backend server is not reachable on http://127.0.0.1:8000. Start uvicorn in your backend terminal and click Retry."
+            "Spendly server is waking up or unreachable right now. Wait 20-30 seconds and click Retry."
           );
         }
         return;
@@ -292,7 +292,12 @@ function App() {
         setPreferences({ ...DEFAULT_PREFERENCES, ...loadedPrefs });
       }
 
-      const token = getAuthToken();
+      const rawToken = getAuthToken();
+      const token = rawToken === "offline-demo-session" ? "" : rawToken;
+      if (rawToken === "offline-demo-session") {
+        setAuthToken("");
+      }
+
       if (isOnline && token) {
         try {
           const me = await fetchMeApi();
@@ -312,24 +317,12 @@ function App() {
             loadedSubs,
             loadedGoals,
             false,
-            me.user.id === "local-user"
+            false
           );
           return;
         } catch {
           setAuthToken("");
         }
-      }
-
-      if (!isOnline && token === "offline-demo-session") {
-        setAuthUser({
-          id: "local-user",
-          name: "Nishita",
-          email: "nishita@spendly.local",
-        });
-        setTransactions(loadedTx);
-        setBudgets(loadedBudgets);
-        setSubscriptions(loadedSubs);
-        setGoals(loadedGoals);
       }
 
       setAuthReady(true);
